@@ -1,0 +1,21 @@
+# Racikan save, log, dan file game tidak ikut di-push
+game/
+DLC/
+user/
+out/
+*.pkg
+*.pkg.zst
+*.rar
+*.zip
+*.7z
+*.bin
+*.elf
+*.DAT
+*.dat
+*.sav
+*.iso
+*.chd
+*.log
+__pycache__/
+*.pyc
+.save_backup_*/

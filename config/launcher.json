@@ -1,0 +1,28 @@
+{
+  "game": "C:\\Games\\Basara4PC\\game",
+  "dlc_dir": "C:\\Games\\Basara4PC-ID\\DLC",
+  "display_mode": "fullscreen",
+  "vsync": true,
+  "fps_limit": 120,
+  "rcas": false,
+  "anisotropy": 4,
+  "resolution": "native",
+  "upscale": "fsr1",
+  "audio_log": false,
+  "audio_wav": false,
+  "render_trace": false,
+  "gpu_index": -1,
+  "keymap": {},
+  "mouse_camera": true,
+  "mouse_sens": 100,
+  "cheats": [
+    "gold",
+    "special_coin",
+    "growth_points",
+    "weapon_points",
+    "weapon_rank_points"
+  ],
+  "input_mode": "kbm_coop",
+  "language": "id",
+  "game_language": "id"
+}
